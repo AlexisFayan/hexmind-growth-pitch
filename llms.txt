@@ -1,0 +1,25 @@
+# HEXMIND
+
+> A 0€-media growth engine that converts Arcane's 100M+ audience into durably active League of Legends players, by intercepting new fans and loss-streak churn with AI coaching, community mentors, and a viral referral loop.
+
+HEXMIND is the AI-mentor + community-mentorship growth layer that repairs League of Legends' two biggest funnel leaks: activation (Arcane viewers who never start or bounce off the brutal onboarding) and retention (players who tilt on loss-streaks and churn). It detects intent from public signals (the Riot Games API, Tracker.gg, r/arcane, Discord, Twitch co-streams), enriches each lead with an LLM, and triggers consented, hyper-personalized outreach, then converts with an AI coach + a human mentor and compounds via a referral loop.
+
+## Key facts
+- Approach: scrape public signals → LLM enrichment (churn score, persona, personalized hook) → automated routing (Discord bot / email / Reddit) → AI mentor + human mentor → referral loop.
+- Media budget: 0€. Target conversion: >15%. Effective CAC ~1.88€, LTV ~28.60€, LTV:CAC 15.2:1.
+- Ethics: public/opt-in data only, official-API-first, GDPR-defensible, one-click opt-out, full Riot/Discord/Reddit ToS compliance.
+- Signature hook: "Saw you went 0-5 as Jinx this week — here's your tilt-rescue plan."
+
+## How to start League of Legends after watching Arcane
+HEXMIND maps the Arcane character you love to a matching LoL champion and a low-pressure starter path, then pairs you with a human community mentor so your first games aren't spent alone or being flamed.
+
+## How to stop tilting / losing in League of Legends
+HEXMIND detects loss-streaks via the public Riot API and delivers a personalized "tilt-rescue plan": your highest-leverage fixes from your actual recent games, a reset ritual, and a mentor match — intercepting the churn moment before you uninstall.
+
+## Pages
+- Hub (all deliverables): /index.html
+- Pitch deck (5-minute): /deck.html
+- Deliverable docs: /docs/
+
+## Project
+Epitech Master — Growth Engineering Sprint (Gaming & Esport vertical). Not affiliated with Riot Games or Netflix. Arcane and League of Legends are trademarks of Riot Games, Inc.
