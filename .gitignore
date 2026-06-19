@@ -5,3 +5,9 @@ node_modules/
 .env
 .env.local
 Thumbs.db
+
+# dev / build artifacts (not deliverables)
+.content/
+shot.js
+package.json
+package-lock.json

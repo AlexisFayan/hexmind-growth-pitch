@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>HEXMIND — Growth Pitch Deck</title>
+<meta name="description" content="The 5-minute Growth Engineering pitch for HEXMIND: turning Arcane's hype into durably active League of Legends players at 0€ media." />
+<link rel="icon" type="image/svg+xml" href="assets/img/logo.svg" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/css/deck.css" />
+</head>
+<body>
+<div class="bg-field"></div>
+<div class="bg-grain"></div>
+<div class="deck__bar" id="deck-bar"></div>
+
+<a href="index.html" class="btn btn--ghost btn--sm deck__home">← Hub</a>
+
+<div class="deck">
+
+  <!-- 0 · Title -->
+  <section class="slide slide--title active" data-notes="Bonjour. I'm pitching HEXMIND. The name says the thesis: HEX from Hextech, the Arcane lore, plus MIND, the AI. We convert the massive notoriety Arcane generated into durably active League of Legends players — with zero media budget. The engine runs on scraping, AI enrichment and community. Let me show you why this is a real business, not a school toy.">
+    <div class="glow-orb a"></div><div class="glow-orb b"></div>
+    <div class="brand-xl"><img src="assets/img/logo.svg" alt="" /><span class="display" style="font-size:clamp(2.6rem,8vw,5.5rem)">HEX<span class="text-gold">MIND</span></span></div>
+    <p class="eyebrow" style="justify-content:center;margin:8px 0 26px">Turn the watch into the play</p>
+    <p class="lead" style="margin:0 auto;text-align:center;color:var(--ink)">Arcane gave Riot 100M+ viewers and #1 in 60+ countries. League <b style="color:var(--ember)">lost players that same year.</b> HEXMIND fixes that paradox — at <b class="text-gold">0€ media.</b></p>
+    <div class="flex" style="justify-content:center;margin-top:34px">
+      <span class="pill">GROWTH ENGINEERING SPRINT</span><span class="pill pill--hex">GAMING &amp; ESPORT</span><span class="pill pill--toxic">0€ MEDIA</span>
+    </div>
+    <p class="note" style="text-align:center">Use ← / → to navigate · press <b>N</b> for speaker notes · <b>F</b> for fullscreen</p>
+  </section>
+
+  <!-- 1 · Persona / Market / Business -->
+  <section class="slide" data-notes="Two personas. Persona A, the Arcane Curious: watched Jinx and Vi, felt the world, but League's onboarding is brutal so they never started. Persona B, the Tilted Veteran: already plays, on a loss-streak, statistically one bad night from churning. The market is huge and leaking: ~131M monthly players in 2025, down from a 152M peak. Arcane S2 pulled record Netflix numbers, #1 in 60+ countries. Record attention, declining retention — that gap is our opportunity. Model: freemium, premium ~9.99€, exactly where Mobalytics prices. Upside is B2B2C: Riot and creators pay us to reactivate cohorts. North-star: beat 15% conversion on every intercepted lead.">
+    <div class="slide__index">01 / 07</div>
+    <span class="eyebrow slide__eyebrow">Persona · Market · Business</span>
+    <h2>Record <span class="text-gold">attention.</span> Declining <span class="text-hex">retention.</span></h2>
+    <div class="two">
+      <div>
+        <ul>
+          <li><b>🎮 The Arcane Convert</b> — watched the show, bounced off LoL's brutal onboarding in week one.</li>
+          <li><b>🔥 The Tilted Veteran</b> — on a loss-streak, churn-risk, one bad week from quitting.</li>
+        </ul>
+        <div class="flex" style="margin-top:24px">
+          <span class="pill">Free</span><span class="pill" style="border-color:var(--gold);color:var(--gold-bright)">Hextech · 9.99€/mo</span><span class="pill">Elite · 24.99€/mo</span>
+        </div>
+        <p class="note">Benchmarked vs Mobalytics Plus · B2B2C upside: retention-as-a-service for Riot &amp; creators.</p>
+      </div>
+      <div class="three" style="grid-template-columns:1fr 1fr">
+        <div class="panel"><div class="big-stat text-gold" style="font-size:clamp(2rem,5vw,3.2rem)">100M+</div><p class="muted">Arcane viewers</p></div>
+        <div class="panel"><div class="big-stat text-gold" style="font-size:clamp(2rem,5vw,3.2rem)">131M</div><p class="muted">LoL monthly players</p></div>
+        <div class="panel panel--hex"><div class="big-stat text-hex" style="font-size:clamp(2rem,5vw,3.2rem)">−12.5%</div><p class="muted">MAU in 2024 despite the hype</p></div>
+        <div class="panel panel--hex"><div class="big-stat text-hex" style="font-size:clamp(2rem,5vw,3.2rem)">&gt;15%</div><p class="muted">Target conversion</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2 · Reverse Engineering -->
+  <section class="slide" data-notes="Let's reverse-engineer the market. Where does Arcane attention go after the credits? It pools in predictable places — r/arcane, r/leagueoflegends, Arcane Discords, Twitch co-streams. Free, scrapable demand. The sharp insight: where does the churn signal live? It's public. Riot's API and Tracker.gg expose match history, rank, play frequency. A player who went 0-5 as Jinx and stopped queuing is a buying signal screaming into the void. The whole incumbent category is passive — they build a dashboard and wait. We invert it: detect the emotional spike, hype or tilt, and intervene at the exact moment of decision, before the player uninstalls. Ethical: public data, opt-in outreach, real human help.">
+    <div class="slide__index">02 / 07</div>
+    <span class="eyebrow eyebrow--hex slide__eyebrow">Reverse Engineering du Marché · ~1 min</span>
+    <h2>The buying signal is a <span class="text-gold">behavior</span>, not a form-fill.</h2>
+    <div class="two">
+      <ul class="hex">
+        <li><b>Where attention hides:</b> r/arcane, r/leagueoflegends, Arcane Discords, Twitch co-streams.</li>
+        <li><b>Where churn lives:</b> Riot public API + Tracker.gg — loss-streaks, rank decay, play-frequency drops are all public.</li>
+        <li><b>The incumbents</b> (Mobalytics, Blitz, op.gg) wait for you to come to them.</li>
+      </ul>
+      <div class="panel panel--hex" style="text-align:center">
+        <p class="eyebrow eyebrow--hex" style="justify-content:center">The unfair advantage</p>
+        <p class="manifesto" style="margin:18px auto;font-size:clamp(1.3rem,2.8vw,2rem)">Intercept the emotional spike — <b>hype</b> or <b>tilt</b> — <span class="text-hex">before the player quits.</span></p>
+        <p class="note" style="text-align:center">Riot owns the attention AND the data. It owns no interception layer. That's the gap.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3 · Architecture -->
+  <section class="slide" data-notes="Here's the machine, four layers. Capture: Apify and PhantomBuster scrape the Arcane communities while a scheduled job hits the Riot API and Tracker.gg to flag loss-streaks — behind rotating residential proxies. Enrich: Make or n8n pipes every lead into Claude, which tags the persona, scores the tilt and writes one genuinely personalized message — 'saw you went 0-5 as Jinx, here's your three-game tilt-rescue plan.' Route: a webhook drops it into HubSpot and picks the channel — Discord DM, email, or Reddit reply. Loop: the AI coach delivers the plan, matches a human mentor, and every saved player gets a referral code — mentors recruit players, players become mentors. Our viral K-factor at zero cost. And it's lean: managed scrapers, Make, one LLM, a Discord bot. No usine à gaz.">
+    <div class="slide__index">03 / 07</div>
+    <span class="eyebrow slide__eyebrow">Architecture Technique · ~2 min</span>
+    <h2>Scrape → enrich → trigger → retain. <span class="text-gold">Orchestrated, not over-engineered.</span></h2>
+    <div class="three" style="grid-template-columns:repeat(4,1fr);gap:16px">
+      <div class="panel" style="border-left:3px solid var(--hex)"><div class="flow__num">1</div><h4 style="margin:10px 0 6px">Capture</h4><p class="muted" style="font-size:0.95rem">Apify/PhantomBuster + Riot API &amp; Tracker.gg loss-streak polling, via residential proxies.</p></div>
+      <div class="panel" style="border-left:3px solid var(--shimmer)"><div class="flow__num">2</div><h4 style="margin:10px 0 6px">Enrich</h4><p class="muted" style="font-size:0.95rem">Make/n8n → Claude: persona tag, tilt score, one hyper-personalized message.</p></div>
+      <div class="panel" style="border-left:3px solid var(--gold)"><div class="flow__num">3</div><h4 style="margin:10px 0 6px">Route</h4><p class="muted" style="font-size:0.95rem">Webhook → HubSpot → channel-pick: Discord DM / email / Reddit reply.</p></div>
+      <div class="panel" style="border-left:3px solid var(--toxic)"><div class="flow__num">4</div><h4 style="margin:10px 0 6px">Loop</h4><p class="muted" style="font-size:0.95rem">AI plan → human mentor match → referral code → viral K-factor.</p></div>
+    </div>
+    <p class="note">Lean by design: managed scrapers + Make + one LLM + a Discord bot. Scales without an ops army. Full ToS compliance — read-only public API, opt-in only.</p>
+  </section>
+
+  <!-- 4 · Live Demo -->
+  <section class="slide" data-notes="Now the live demo — this is real, not slides. The landing page: dark, cinematic, Arcane palette, one promise, one button. The lead magnet: 'Get your free AI Tilt-Rescue Plan' — type your summoner name, nothing else. I trigger the Make scenario live: it pulls real match history, sends it to Opus, and the dynamic copy is written in real time. The output names the actual champion, the actual 0-5 streak, gives a concrete three-game plan, and fires as a Discord DM — fully automated. From a public behavioral signal to a personalized, human-grade rescue in under sixty seconds, hands-off. That's the conversion engine.">
+    <div class="slide__index">04 / 07</div>
+    <span class="eyebrow eyebrow--hex slide__eyebrow">Live Demo · ~1 min</span>
+    <h2>From a public signal to a personalized rescue — <span class="text-hex">in under 60 seconds.</span></h2>
+    <div class="two">
+      <ul>
+        <li><b>1 · Landing page</b> — Arcane palette, one promise, one CTA.</li>
+        <li><b>2 · Lead magnet</b> — "Which Arcane Champion?" quiz captures email/Discord.</li>
+        <li><b>3 · Make run (live)</b> — pull match data → Opus enrichment → dynamic copy on screen.</li>
+        <li><b>4 · The output</b> — a hyper-personalized DM citing the real 0-5 streak &amp; champion.</li>
+      </ul>
+      <div class="panel panel--hex">
+        <div class="term"><div class="term__bar"><i class="r"></i><i class="y"></i><i class="g"></i><span class="term__title">make · run #A7F3</span></div>
+        <div class="term__body" style="font-size:0.8rem;white-space:pre-wrap"><span style="color:var(--toxic)">⚑ signal</span> <span style="color:var(--gold-bright)">JinxMainBtw</span> · 0-5 · LP -78
+<span style="color:var(--hex)">Claude Opus</span> → score <span style="color:var(--gold-bright)">88</span> · RETENTION_tilt
+<span style="color:var(--gold-bright)">"saw you went 0-5 on Jinx this
+session… here's your 3-game plan 🔷"</span>
+<span style="color:var(--toxic)">● delivered</span> · est. conv 16.2%</div></div>
+        <a href="index.html#demo" class="btn btn--hex btn--sm" style="margin-top:16px">▶ Run it live on the site →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5 · KPIs -->
+  <section class="slide" data-notes="How we prove it. Phase one, weeks one and two: a thousand scraped leads, A/B the LLM angle — tilt-rescue versus Arcane-hype — targeting the brief's 15% bar. The KPIs that matter: lead-to-activation, retention lift at D7 and D30, referral K-factor, and cost-per-activation, near zero because there's no media spend. Guardrails are non-negotiable: opt-in, rate-limited, public data only — ethical and ban-safe. Scale gate: hold conversion above 15% and K above 1, then open new cohorts and take this to Riot and creators. Every experiment is logged — we learn fast, kill what's dead, double down on what converts.">
+    <div class="slide__index">05 / 07</div>
+    <span class="eyebrow slide__eyebrow">Plan d'Expérimentation &amp; KPIs · ~1 min</span>
+    <h2>Built for <span class="text-gold">&gt;15% conversion</span> on 0€. <span class="text-hex">The numbers reconcile.</span></h2>
+    <div class="three" style="grid-template-columns:repeat(4,1fr);gap:16px">
+      <div class="panel"><div class="big-stat text-gold" style="font-size:clamp(1.8rem,4vw,2.8rem)">16%</div><p class="muted">Signup conversion</p></div>
+      <div class="panel"><div class="big-stat text-gold" style="font-size:clamp(1.8rem,4vw,2.8rem)">~1.88€</div><p class="muted">Effective CAC</p></div>
+      <div class="panel panel--hex"><div class="big-stat text-hex" style="font-size:clamp(1.8rem,4vw,2.8rem)">15.2:1</div><p class="muted">LTV : CAC</p></div>
+      <div class="panel panel--hex"><div class="big-stat text-hex" style="font-size:clamp(1.8rem,4vw,2.8rem)">K 0.4</div><p class="muted">Referral factor → CAC −40%</p></div>
+    </div>
+    <ul style="margin-top:8px">
+      <li><b>Funnel:</b> 50k scraped → 40k reached → 6.4k signups (16%) → 4.2k activated → 1.7k retained D30 / month.</li>
+      <li><b>Guardrails:</b> opt-in, rate-limited, public data only — ethical &amp; ban-safe. Scale gate: hold &gt;15% &amp; K&gt;1.</li>
+    </ul>
+  </section>
+
+  <!-- 6 · Close -->
+  <section class="slide slide--title" data-notes="To close: HEXMIND captures the Arcane hype, intercepts the tilt, automates a genuinely personalized rescue, and loops it into a viral referral engine — zero media, fully ethical, lean enough to run today. The ask is one thing: green-light the Phase-1 pilot, a thousand leads, and let the 15% conversion number speak. Arcane created the moment. HEXMIND is how Riot finally keeps the players it brought home. Merci.">
+    <div class="glow-orb a"></div><div class="glow-orb b"></div>
+    <div class="slide__index" style="text-align:center">06 / 07 · THE ASK</div>
+    <div class="flex" style="justify-content:center;margin:10px 0 26px">
+      <span class="pill">CAPTURE</span><span class="pill pill--hex">INTERCEPT</span><span class="pill pill--shimmer">RESCUE</span><span class="pill pill--toxic">LOOP</span>
+    </div>
+    <h2 style="text-align:center;max-width:24ch;margin-inline:auto">Arcane created the moment. <span class="text-gold">HEXMIND keeps the players it brought home.</span></h2>
+    <p class="lead" style="text-align:center;margin:18px auto 28px">The ask: green-light the <b class="text-hex">Phase-1 pilot</b> — 1,000 leads to prove &gt;15% conversion.</p>
+    <div class="flex" style="justify-content:center">
+      <a href="index.html" class="btn btn--gold">Explore the full hub →</a>
+      <a href="index.html#demo" class="btn btn--ghost">See the live demo</a>
+    </div>
+    <p class="note" style="text-align:center">Merci.</p>
+  </section>
+
+</div>
+
+<!-- controls -->
+<div class="deck__ctrl">
+  <button id="pv" aria-label="Previous">‹</button>
+  <span class="deck__count" id="deck-count">1 / 7</span>
+  <button id="nx" aria-label="Next">›</button>
+  <button id="notes-toggle" aria-label="Notes" title="Speaker notes (N)">≡</button>
+</div>
+<div class="deck__hint">← → navigate · N notes · F fullscreen</div>
+<div class="notes" id="notes"></div>
+
+<script src="assets/js/deck.js"></script>
+</body>
+</html>

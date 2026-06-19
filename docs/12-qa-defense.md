@@ -1,0 +1,39 @@
+# HEXMIND — Q&A Resilience Playbook
+
+> Six board-grade rebuttals to the jury's trap questions. Each answer is built on the same defensible thesis: HEXMIND is an owned-channel, opt-in, EU-defensible activation+retention engine — not a spam cannon. We lead with official APIs over scraping, legitimate interest backed by data minimization on RGPD, authenticated low-volume warmed sending domains, and a Riot partnership path rather than adversarial scraping. Numbers below are verified against Riot, Discord, and 2025 deliverability standards; anything modeled is flagged as an estimate.
+
+### 1. "Your DMs and cold emails will land in spam — how do you guarantee deliverability?"
+
+We treat deliverability as infrastructure, not luck. EMAIL: dedicated sending domains (never the corporate root), full SPF + DKIM + DMARC alignment (start p=none, escalate to p=quarantine), and RFC 8058 one-click unsubscribe — both mandatory under Google/Yahoo/Microsoft 2025 bulk-sender rules. We warm every new mailbox for 4-6 weeks: ~5-10 sends/day in weeks 1-2, scaling to a hard ceiling of ~30-40/inbox/day, then scale by adding mailboxes, not by blasting one. We hold spam complaints under the 0.1-0.3% threshold and bounces under 2% (list-verified pre-send). DISCORD: we do NOT mass-cold-DM (that violates ToS and triggers Cloudflare bans at 10k invalid requests / 10 min). Instead HEXMIND lives as an opt-in bot inside servers where users add it; bot calls respect the 50 req/s global limit and per-route headers, never hard-coded. The real answer: our primary channel is OWNED + OPT-IN (in-server bot, referral links), so deliverability is a reputation game we control, not an inbox lottery.
+
+### 2. "Scraping breaks the moment they detect you — proxies, headless browsers, robots.txt. Defend it."
+
+Hierarchy of data sourcing, official-first. TIER 1 (primary): the official Riot Games API for loss-streak/match data — production keys, request signing, and respect for both application AND per-method per-region rate limits, with a token-bucket limiter (dev keys are 20 req/s and 100 req / 2 min; we request a production key for scale). We back off cleanly on 429s. TIER 2 (community signal only): public Reddit/Discord content via official APIs or low-volume reads, never authenticated-area scraping. TIER 3 (fallback, last resort): for purely public profile pages we use rotating residential proxies + realistic fingerprints, but ONLY where robots.txt and ToS permit, and we cache aggressively to minimize footprint. The anti-fragile design: we are not dependent on scraping. If a scraper breaks, the Riot API and our opt-in inbound channels keep the machine running. We optimize for resilience, not for beating someone's bot-detection.
+
+### 3. "This is RGPD/GDPR suicide — you're processing people's data without consent."
+
+It is defensible, and here's the legal architecture. (a) LEGAL BASIS: for B2C outreach on publicly available gaming identifiers we rely on legitimate interest (Art. 6.1.f) with a documented LIA (Legitimate Interest Assessment) balancing test; for any ongoing marketing we convert to explicit consent (opt-in) at first contact. (b) DATA MINIMIZATION: we store only what activation needs — in-game handle, public match stats, a churn score — never sensitive categories, never more than necessary. (c) TRANSPARENCY: first message identifies us, states the source of the data, and gives a one-click opt-out + erasure path (Art. 17 right to be forgotten honored within 30 days, automated via webhook). (d) For EU residents, we default to the stricter consent standard rather than argue the LI edge case — which is exactly why the model survives a CNIL-style audit. Public data is NOT free data, and we treat it that way. That conservatism is our moat, not our weakness.
+
+### 4. "Nobody finds you — how do you get cited by ChatGPT, Perplexity, and Google AI Overviews (GEO)?"
+
+GEO is the new SEO and we engineer for it deliberately. (1) STRUCTURED, EXTRACTABLE CONTENT: we publish answer-shaped pages ("how to stop tilting in LoL", "best Jinx coaching after Arcane") with clear H-structure, FAQ schema, and quotable stat blocks LLMs lift verbatim. (2) ENTITY + CITATION FOOTPRINT: presence on the sources LLMs trust for gaming — Reddit threads, community wikis, and earned mentions — because retrieval-augmented models over-index on Reddit and high-authority community pages. (3) FRESHNESS + SPECIFICITY: data-rich, dated, niche content (post-Arcane activation playbooks) gets cited because it answers long-tail prompts generic sites can't. (4) llms.txt + clean crawlability so AI crawlers ingest us. We measure share-of-voice in AI answers (estimate: targeting citation in top-3 LLM responses for 20+ seed prompts within 90 days) — not just blue-link rank.
+
+### 5. "Be honest — isn't this just spam with extra steps?"
+
+No, and the distinction is structural, not cosmetic. Spam is high-volume, untargeted, irrelevant, and impossible to escape. HEXMIND is the inverse on all four axes: (a) HYPER-RELEVANT — we only reach a player when a real, public signal says they need help ("you went 0-5 as Jinx this week, here's your tilt-rescue plan"); the message IS the value. (b) LOW-VOLUME by design — owned-channel + opt-in, capped sends, quality over blast. (c) PERMISSIONED — clear identity, clear source, one-click opt-out from message one. (d) GENUINELY USEFUL — we're handing a frustrated player a coaching plan and a human mentor, not selling junk. The proof is the metric: spam converts at <1%; our target is >15% because we only talk to people the data says we can actually help. If a channel's complaint rate ticks up, we kill it. Spammers don't do that — we do.
+
+### 6. "Riot will sue you into oblivion — what's your legal and partnership play?"
+
+We are built to be Riot's ally, not their adversary, and the surface area for a lawsuit is minimal by design. LEGAL POSTURE: we use Riot's OWN official API under its developer policy (production key, attribution, no reselling raw data), we don't decompile the client, we don't touch the game binary, and we don't enable cheating, botting, or boosting — the things Riot actually litigates. Third-party stat/coaching tools on the Riot API (Mobalytics, Blitz, op.gg, Tracker) exist and operate openly; we sit squarely in that accepted category. PARTNERSHIP PATH: HEXMIND solves Riot's exact post-Arcane problem — converting 100M+ Netflix viewers (estimate, Arcane's massive cross-platform reach) into retained players and reducing tilt-churn. That is aligned incentive, not theft. Our roadmap: launch compliant on the public API, prove activation/retention lift, then pursue an official Riot Games API partnership / Riot Games Inc. program slot. We don't get sued — we get acqui-hired or partnered. That's the endgame.
+
+## Verified references
+
+- Verified numbers — Riot dev key: 20 req/s and 100 req/2min, 429 on overflow (riotgames.com DevRel changelog); production key needed for scale.
+- Verified — Discord: 50 req/s global limit, parse headers don't hard-code, 10k invalid req/10min triggers 24h IP ban; mass cold-DM violates ToS (docs.discord.com).
+- Verified — 2025 bulk-sender rules (Google/Yahoo/Microsoft, May 5 2025): SPF+DKIM+DMARC + RFC 8058 one-click unsub mandatory; spam complaints <0.1-0.3%, bounces <2%; new-domain warmup 5-10/day scaling to 30-40/inbox/day over 4-6 weeks (instantly.ai, topo.io).
+- Flagged as estimate: Arcane 100M+ audience reach, >15% conversion target, GEO citation targets — modeled/benchmark figures, not cited facts.
+- Through-line for the pitch: owned-channel + opt-in + official-API-first = the same answer defends deliverability, anti-scraping, RGPD, ethics, and Riot risk simultaneously.
+
+
+---
+*HEXMIND — Growth Engineering Sprint · Generated deliverable. Not affiliated with Riot Games or Netflix.*

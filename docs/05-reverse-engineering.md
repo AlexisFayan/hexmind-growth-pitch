@@ -1,0 +1,32 @@
+# Reverse Engineering du Marché — The HEXMIND Opportunity Map
+
+> Arcane manufactured one of the largest attention spikes in gaming history (most-watched #1 series on Netflix, #1 in 60+ countries for S2), yet League of Legends' MAU actually DECLINED ~12.5% in 2024, falling from a ~152M peak (2022-23) to ~131M. That is the entire thesis in one line: Riot converted cultural notoriety into views, not into durably active players. The market failure decomposes into three stacked layers. LAYER A — ATTENTION SOURCES: where 100M+ post-Arcane eyeballs concentrate (Reddit, Discord, Twitch co-streams, YouTube, TikTok, Riot/Tracker.gg public data). LAYER B — THE LEAKS: where that attention is destroyed — Riot's onboarding funnel drops curious viewers at a brutal skill cliff, the loss-streak/tilt spiral churns existing players, no competitor intercepts at the emotional moment of churn, and the category is invisible to AI/GEO search. LAYER C — HEXMIND INTERCEPTION: a lean scrape-enrich-trigger machine plus a mentor/referral viral loop that plugs each leak at 0€ media. THE FLAW: the single biggest exploitable gap is the unmonetized, uncaptured emotional moment between "Arcane made me curious / my last game tilted me" and "I quit" — Riot owns the attention and the data (public API) but has no human, personalized, real-time interception layer. THE ARBITRAGE: the gap exists because Riot optimizes a 15-year-old game engine and global esport, not 1:1 activation/rescue; the raw signals are FREE and PUBLIC (Riot API loss-streaks, public Reddit/Discord intent), so a small team with Make/n8n + LLM enrichment can intercept at scale with zero media spend while incumbents stay silent.
+
+### LAYER A — Attention Sources (where post-Arcane eyeballs concentrate)
+
+Arcane is the most-watched #1 series in Netflix history, with S2 hitting #1 in 60+ countries and 6.3M households / 12.6M hours in its premiere week alone — a 100M+ cumulative cultural audience. That attention pools, in descending intent, at: (1) r/arcane + r/leagueoflegends (millions of subscribers, public posts = explicit intent: 'just watched Arcane, should I try LoL?'); (2) LoL & Arcane Discord servers (hundreds of thousands of members, real-time DM-reachable); (3) Twitch Arcane co-streams + LoL streams (live curiosity, chat scrapeable); (4) YouTube/TikTok Arcane clips (comment-section intent); (5) Riot Games public API + Tracker.gg (behavioral data — match history, win/loss streaks, rank — the richest, most underused signal). Each source is free to monitor.
+
+### LAYER B — The Leaks (where attention is destroyed)
+
+LEAK 1 — The Activation Cliff: curious Arcane viewers hit a 15-year-old game with a punishing skill barrier; F2P games lose most new registrants in the first days, and new LoL players are walled into bot games until ~level 3. Notoriety converts to a download, then a bounce. LEAK 2 — The Tilt/Loss-Streak Spiral: research on LoL retention shows inter-match gap (a churn precursor) spikes after losses; a 0-5 streak is a measurable, public, pre-churn distress signal Riot does not act on 1:1. LEAK 3 — No Competitor Interception: coaching exists (Mobalytics, ProGuides, Blitz, Discord coaches) but it's pull-based dashboards/marketplaces — nobody proactively intercepts a player AT the tilting moment with personalized human+AI rescue. LEAK 4 — GEO/AI-Search Blindspot: 'how to stop tilting in LoL' / 'is LoL worth starting after Arcane' is answered by generic forums, not an optimized brand — the category is invisible to LLM/AI-search surfaces.
+
+### LAYER B (quantified) — The conversion gap Riot left on the table
+
+The hard proof of failure: despite Arcane's record attention, LoL MAU fell ~12.5% in 2024 (~152M peak 2022-23 → ~131M). The Netflix-to-game funnel leaked at near-total loss on net. Even a low single-digit recapture of the 100M+ Arcane audience, or a fractional reduction in tilt-churn across 131M MAU, is a massive, defensible TAM — and it's sitting in public data that costs 0€ to detect. Numbers above marked as 2024 figures from public reporting; precise Netflix view totals are not officially disclosed (estimate).
+
+### LAYER C — HEXMIND Interception Points (plug each leak)
+
+PLUG LEAK 1 (Activation): scrape r/arcane + Arcane Discords + co-stream chat for new-curiosity intent → LLM enriches each lead (which champion they love, e.g. Jinx) → trigger a hyper-personalized Reddit reply / Discord DM: 'Loved Jinx in Arcane? Here's your 7-day, zero-rage path to playing her.' PLUG LEAK 2 (Retention): poll Riot public API / Tracker.gg for loss-streak + tilt signals → AI generates a tilt-rescue plan → 'Saw you went 0-5 as Jinx this week — here's your reset plan' → match to a human community mentor. PLUG LEAK 3 (Competitor gap): be the ONLY proactive, emotional-moment interceptor (AI mentor + human mentor), not a passive dashboard. PLUG LEAK 4 (GEO): publish AI-search-optimized rescue content so HEXMIND owns 'stop tilting / start LoL after Arcane' answers.
+
+### The Machine (lean stack, no usine à gaz)
+
+Orchestration: Make/n8n. Scrapers: PhantomBuster/Apify on Reddit, Discord, Twitch chat + Riot Games API + Tracker.gg for loss-streak detection. Enrichment: Claude/Opus LLM turns raw signals (champion, KDA, streak, sentiment) into a 1:1 message. Routing: Discord bot DM / Instantly-Lemlist email / Reddit reply, logged to a lightweight CRM (HubSpot). Rotating residential proxies keep scraping resilient and ethical (public data only). The viral layer: every rescued player gets a referral/mentor loop — become a mentor, earn status, invite a tilting friend — turning each intercepted churn into 1.x new reach. Targets a >15% conversion benchmark because outreach is triggered on explicit intent, not cold.
+
+## The flaw & the arbitrage
+
+- THE FLAW: Riot owns the attention (100M+ Arcane viewers) AND the data (free public API exposing every loss-streak), but has ZERO human, personalized, real-time layer at the exact emotional moment a curious viewer or tilting player decides to quit. That moment is the unguarded gate.
+- THE ARBITRAGE: The gap is exploitable at 0€ because the highest-intent signals are FREE and PUBLIC — Riot API loss-streaks, open Reddit/Discord intent, Twitch chat. Riot optimizes a legacy engine and a global esport, not 1:1 activation/rescue; incumbents (Mobalytics, ProGuides, Blitz) stay pull-based and silent. A lean Make/n8n + LLM machine intercepts at scale before anyone else even shows up.
+
+
+---
+*HEXMIND — Growth Engineering Sprint · Generated deliverable. Not affiliated with Riot Games or Netflix.*
